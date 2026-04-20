@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#FF0D1117</color>
+    <string name="app_name">Mesh2Ride</string>
+    <style name="Theme.Mesh2Ride" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#FF0D1117</item>
+        <item name="android:navigationBarColor">#FF0D1117</item>
+        <item name="android:windowBackground">#FF0D1117</item>
+    </style>
+</resources>

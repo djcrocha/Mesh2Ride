@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.mesh2ride.app-mergeDebugResources-60:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "/Users/djcrocha/.gradle/caches/8.11.1/transforms/8d0afd1c5636e2dfa4d7df8e86c149e2/transformed/material3-release/res/values-v30/values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}

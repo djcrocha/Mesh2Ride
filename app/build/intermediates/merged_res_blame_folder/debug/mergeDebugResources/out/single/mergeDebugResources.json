@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "/Users/djcrocha/.gradle/daemon/8.11.1/com.mesh2ride.app-debug-62:/drawable_img_rally_car.png.flat",
+        "source": "/Users/djcrocha/.gradle/daemon/8.11.1/com.mesh2ride.app-main-64:/drawable/img_rally_car.png"
+    },
+    {
+        "merged": "/Users/djcrocha/.gradle/daemon/8.11.1/com.mesh2ride.app-debug-62:/drawable_img_dirt_bike.png.flat",
+        "source": "/Users/djcrocha/.gradle/daemon/8.11.1/com.mesh2ride.app-main-64:/drawable/img_dirt_bike.png"
+    },
+    {
+        "merged": "/Users/djcrocha/.gradle/daemon/8.11.1/com.mesh2ride.app-debug-62:/drawable_ic_notification.xml.flat",
+        "source": "/Users/djcrocha/.gradle/daemon/8.11.1/com.mesh2ride.app-main-64:/drawable/ic_notification.xml"
+    },
+    {
+        "merged": "com.mesh2ride.app-debug-62:/drawable_img_dakar_hero.png.flat",
+        "source": "com.mesh2ride.app-main-64:/drawable/img_dakar_hero.png"
+    },
+    {
+        "merged": "/Users/djcrocha/.gradle/daemon/8.11.1/com.mesh2ride.app-debug-62:/drawable_img_dakar_hero.png.flat",
+        "source": "/Users/djcrocha/.gradle/daemon/8.11.1/com.mesh2ride.app-main-64:/drawable/img_dakar_hero.png"
+    },
+    {
+        "merged": "/Users/djcrocha/.gradle/daemon/8.11.1/com.mesh2ride.app-debug-62:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/djcrocha/.gradle/daemon/8.11.1/com.mesh2ride.app-main-64:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/djcrocha/.gradle/daemon/8.11.1/com.mesh2ride.app-debug-62:/xml_file_paths.xml.flat",
+        "source": "/Users/djcrocha/.gradle/daemon/8.11.1/com.mesh2ride.app-main-64:/xml/file_paths.xml"
+    }
+]

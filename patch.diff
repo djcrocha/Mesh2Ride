@@ -1,0 +1,63 @@
+--- /Users/djcrocha/Mesh2Ride/app/src/main/java/com/mesh2ride/osmand/OsmAndBridge.kt
++++ /Users/djcrocha/Mesh2Ride/app/src/main/java/com/mesh2ride/osmand/OsmAndBridge.kt
+@@ -14,6 +15,10 @@
+ import dagger.hilt.android.qualifiers.ApplicationContext
+-import net.osmand.aidl.IOsmAndAidlInterface
+-import net.osmand.aidl.maplayer.point.AMapPoint
++import net.osmand.aidlapi.IOsmAndAidlInterface
++import net.osmand.aidlapi.maplayer.AMapLayer
++import net.osmand.aidlapi.maplayer.AddMapLayerParams
++import net.osmand.aidlapi.maplayer.RemoveMapLayerParams
++import net.osmand.aidlapi.maplayer.point.AMapPoint
++import net.osmand.aidlapi.maplayer.point.RemoveMapPointParams
++import net.osmand.aidlapi.maplayer.point.UpdateMapPointParams
+ import javax.inject.Inject
+@@ -83,5 +88,5 @@
+         Log.i(TAG, "Connecting to OsmAnd ($osmandPackage)...")
+ 
+-        val intent = Intent("net.osmand.aidl.OsmandAidlServiceV2").apply {
++        val intent = Intent("net.osmand.aidlapi.OsmandAidlServiceV3").apply {
+             setPackage(osmandPackage)
+         }
+         // Fallback to V2 if needed, but the library uses V3 conceptually? 
+@@ -126,5 +131,7 @@
+         try {
+-            osmAndApi?.addMapLayer(
++            osmAndApi?.addMapLayer(AddMapLayerParams(AMapLayer(
+                 LAYER_ID,
+                 LAYER_NAME,
+                 LAYER_Z_ORDER,
+-                emptyList(),
++                null
++            ).apply { setImagePoints(true) }))
+-                false
+-            )
+             Log.i(TAG, "Added OsmAnd Map Layer: $LAYER_NAME")
+@@ -144,3 +151,3 @@
+         try {
+-            osmAndApi?.removeMapLayer(LAYER_ID)
++            osmAndApi?.removeMapLayer(RemoveMapLayerParams(LAYER_ID))
+         } catch (e: Exception) {
+@@ -165,13 +172,6 @@
+             try {
+-                api.updateMapPoint(
+-                    /* layerId = */ LAYER_ID,
+-                    /* pointId = */ nodeId,
+-                    /* shortName = */ rider.shortName,
+-                    /* fullName = */ rider.longName,
+-                    /* typeName = */ LAYER_DESCRIPTION,
+-                    /* color = */ color,
+-                    /* lat = */ rider.latitude,
+-                    /* lon = */ rider.longitude,
+-                    /* details = */ details,
+-                    /* params = */ null
++                val point = AMapPoint(nodeId, rider.shortName, rider.longName, LAYER_DESCRIPTION, color, rider.latitude, rider.longitude, details, emptyMap())
++                api.updateMapPoint(
++                    UpdateMapPointParams(LAYER_ID, point, false)
+                 )
+             } catch (e: Exception) {
+@@ -188,3 +188,3 @@
+         try {
+-            osmAndApi?.removeMapPoint(LAYER_ID, nodeId)
++            osmAndApi?.removeMapPoint(RemoveMapPointParams(LAYER_ID, nodeId))
+             riderColorMap.remove(nodeId)

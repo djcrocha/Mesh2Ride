@@ -1,0 +1,1 @@
+{"className":"com.mesh2ride.service.Hilt_MeshBroadcastReceiver","classAnnotations":["dagger.hilt.android.internal.OnReceiveBytecodeInjectionMarker"],"interfaces":[],"superClasses":["android.content.BroadcastReceiver","java.lang.Object"]}

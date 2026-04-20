@@ -1,0 +1,2 @@
+-keep,allowobfuscation,allowshrinking class com.mesh2ride.ui.settings.SettingsViewModel
+-keep,allowobfuscation,allowshrinking class com.mesh2ride.ui.settings.SettingsViewModel
